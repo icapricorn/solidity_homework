@@ -1,0 +1,20 @@
+{
+  "name": "solidity_homework",
+  "version": "1.0.0",
+  "type": "module",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-ignition": "^3.1.11",
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.7",
+    "@types/node": "^22.20.8",
+    "forge-std": "github:foundry-rs/forge-std#v1.17.0",
+    "hardhat": "^3.24.0",
+    "typescript": "~6.0.3",
+    "viem": "^2.58.13"
+  },
+  "dependencies": {
+    "@chainlink/contracts": "^2.0.0",
+    "@nomicfoundation/hardhat-ethers": "^4.2.3",
+    "@openzeppelin/contracts": "^5.6.1",
+    "hardhat-deploy": "^2.7.1"
+  }
+}
